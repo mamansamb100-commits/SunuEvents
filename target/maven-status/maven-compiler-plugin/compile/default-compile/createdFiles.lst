@@ -1,0 +1,6 @@
+com\sunuevents\SunuEventsApplication.class
+com\sunuevents\model\TicketType.class
+com\sunuevents\model\Event.class
+com\sunuevents\model\Booking.class
+com\sunuevents\service\EventService.class
+com\sunuevents\controller\SiteController.class

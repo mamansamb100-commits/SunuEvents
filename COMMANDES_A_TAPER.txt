@@ -1,0 +1,18 @@
+COMMANDES EXACTES
+
+1) Dézipper le ZIP dans C:\java
+2) Aller dans le dossier :
+cd C:\java\SunuEvents_Java_Projet_Complet
+3) Lancer avec Maven Wrapper :
+.\mvnw.cmd spring-boot:run
+4) Ouvrir : http://localhost:8080
+
+Pages à capturer :
+http://localhost:8080/login
+http://localhost:8080/dashboard
+http://localhost:8080/
+http://localhost:8080/catalogue
+http://localhost:8080/event/1
+http://localhost:8080/organisateur
+
+Pour GitHub : créer un repository nommé SunuEvents, puis envoyer le dossier complet depuis GitHub Desktop ou VS Code.

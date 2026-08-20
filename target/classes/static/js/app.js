@@ -1,0 +1,1 @@
+function scanTicket(){document.getElementById('scanResult').innerHTML='Billet valide : accès autorisé ✅';}
